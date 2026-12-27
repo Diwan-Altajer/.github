@@ -52,6 +52,6 @@ You can reach us through the GitHub profile of the owner, [Yosef-AlSabbah](https
 
 ## تواصل معنا
 
-يمكنك الوصول إلينا من خلال صفحة المالك على GitHub: [Yosef-AlSabbah](https://github.com/Yosef-AlSabbah).
+يمكنك الوصول إلينا من خلال [صفحة المالك على موقع GitHub](https://github.com/Yosef-AlSabbah).
 
 </div>
